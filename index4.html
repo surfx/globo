@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Globo Terrestre Minimalista - WebGPU</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { background-color: #f0f0f0; margin: 0; overflow: hidden; }
+        .label {
+            color: #444;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            pointer-events: none;
+            white-space: nowrap;
+            display: block;
+            /* Centralização baseada no ponto 3D */
+            transform: translate(-50%, -50%);
+            text-shadow: 0 0 4px rgba(255,255,255,0.8);
+        }
+    </style>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.webgpu.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div style="position: absolute; top: 20px; left: 20px; color: #666; font-family: sans-serif; pointer-events: none; z-index: 10;">
+        <h1 style="margin:0; font-weight: 300; letter-spacing: 2px;">MAPA_MINIMALISTA</h1>
+        <p style="margin:5px 0; font-size: 0.8rem; opacity: 0.7;">MODO: TONS_DE_CINZA</p>
+    </div>
+    <script type="module" src="./src/main3.js"></script>
+</body>
+</html>

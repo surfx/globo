@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #050505; /* Fundo do espaço */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+canvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+#labels-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Permite clicar no canvas através dos labels */
+    overflow: hidden;
+}
+
+.label {
+    position: absolute;
+    transform: translate(-50%, -50%); /* Centraliza o ponto */
+    font-size: 11px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    text-shadow: 0 0 5px rgba(0, 255, 204, 0.8), 0 0 10px rgba(0, 255, 204, 0.5);
+    color: #00ffcc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    user-select: none;
+    transition: opacity 0.2s ease-out;
+}
+
+.label.hidden {
+    opacity: 0;
+}
+
+.label.ocean, .label.continent {
+    color: #00ffcc;
+    font-style: normal;
+    opacity: 1;
+}

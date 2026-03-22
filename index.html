@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJETO GLOBO: SISTEMA_DE_VISUALIZAÇÃO</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #050505;
+            color: #00ffcc;
+            font-family: 'Courier New', Courier, monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+            border: 2px solid #00ffcc22;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background: rgba(0, 255, 204, 0.05);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 255, 204, 0.1);
+            backdrop-filter: blur(5px);
+            border: 1px solid #00ffcc33;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 1.5rem;
+            letter-spacing: 4px;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px #00ffcc;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 2px solid #00ffcc55;
+            color: #ffffff;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+        }
+
+        td {
+            padding: 15px 12px;
+            border-bottom: 1px solid #00ffcc22;
+        }
+
+        tr:hover {
+            background: rgba(0, 255, 204, 0.1);
+            cursor: pointer;
+        }
+
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            letter-spacing: 2px;
+            color: #ffffff;
+        }
+
+        .status {
+            font-size: 0.7rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            background: #00ffcc22;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 0.7rem;
+            opacity: 0.5;
+            text-align: center;
+        }
+
+        /* Responsividade */
+        @media (max-width: 480px) {
+            h1 { font-size: 1.1rem; }
+            th { display: none; }
+            td { display: block; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SISTEMA_DE_MAPEAMENTO_TERRA</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>VISUALIZAÇÃO</th>
+                    <th>TECNOLOGIA</th>
+                    <th>STATUS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr onclick="window.location.href='index2.html'">
+                    <td><a href="index2.html">GLOBO REALISTA</a></td>
+                    <td>WebGPU / SATÉLITE</td>
+                    <td><span class="status">ATIVO</span></td>
+                </tr>
+                <tr onclick="window.location.href='index3.html'">
+                    <td><a href="index3.html">GLOBO VETORIAL</a></td>
+                    <td>WebGPU / GEOJSON</td>
+                    <td><span class="status">ATIVO</span></td>
+                </tr>
+                <tr onclick="window.location.href='index4.html'">
+                    <td><a href="index4.html">GLOBO MINIMALISTA</a></td>
+                    <td>WebGPU / CSS2D</td>
+                    <td><span class="status">ATIVO</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="footer">
+            CARREGANDO_DEPENDENCIAS... [THREE.JS v0.170.0]<br>
+            ACESSO_PERMITIDO: USUÁRIO_WEB_GPU
+        </div>
+    </div>
+</body>
+</html>
